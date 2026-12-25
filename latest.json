@@ -1,9 +1,9 @@
 {
-  "enabled": false,
+  "enabled": true,
   "packageName": "com.storm.privacy",
-  "versionCode": 0,
-  "versionName": "",
-  "apkUrl": "",
-  "sha256": "",
-  "releaseNotes": "STORM updates will appear here when signed releases are enabled."
+  "versionCode": 3,
+  "versionName": "0.3.0-m3",
+  "apkUrl": "https://github.com/CloudFrameZ/Storm_Release/releases/download/storm-latest/STORM-latest.apk",
+  "sha256": "6b4a2b00c92d1c9a028c7eb1f2d3324b3b7bae378ed414bbe5134186c05cdcb8",
+  "releaseNotes": "STORM update: security, stability, and app improvements."
 }
